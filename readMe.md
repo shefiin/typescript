@@ -10,4 +10,4 @@
 [x] Enums / as const 
 [x] keyof / typeof
 [x] Utility Types
-[] any/unknown/never/void/
+[x] any/unknown/never/void/
